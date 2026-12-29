@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.dvdcinema" name="DVD Cinema" version="2.0.0" provider-name="Xavier Reynolds">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" version="2.25.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Classic, Cult &amp; DVD-Era Cinema (11,387 Indexed Movies + Live IMDb Search)</summary>
+        <description lang="en_GB">Browse 11,387 classic, cult, and DVD-era movies plus live IMDb search for every movie in existence, featuring Netflix-style Glass TV UI and SD/DVD/Remux stream support ideal for 4K upscaling. Bring your own Debrid (TorBox, Real-Debrid, AllDebrid, Premiumize, etc.) or AIOStreams account — no credentials bundled.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

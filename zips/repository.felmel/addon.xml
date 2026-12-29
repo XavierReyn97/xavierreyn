@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="repository.felmel" name="FEL/MEL Kodi Repository" version="1.0.1" provider-name="Xavier Reynolds">
+<addon id="repository.felmel" name="FEL/MEL Kodi Repository" version="1.1.0" provider-name="Xavier Reynolds">
     <requires>
         <import addon="xbmc.addon" version="12.0.0"/>
     </requires>
@@ -11,8 +11,8 @@
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">FEL Cinema, MEL Cinema, FEL/MEL TV &amp; SpeedTest Pro — by Xavier Reynolds</summary>
-        <description lang="en_GB">Official Kodi repository by Xavier Reynolds hosting FEL Cinema, MEL Cinema, FEL/MEL TV, and SpeedTest Pro.</description>
+        <summary lang="en_GB">FEL Cinema, MEL Cinema, FEL/MEL TV, Blu-ray Cinema, DVD Cinema &amp; SpeedTest Pro — by Xavier Reynolds</summary>
+        <description lang="en_GB">Official Kodi repository by Xavier Reynolds hosting FEL Cinema, MEL Cinema, FEL/MEL TV, Blu-ray Cinema, DVD Cinema, and SpeedTest Pro. Bring your own Debrid or AIOStreams account — zero credentials bundled.</description>
         <platform>all</platform>
     </extension>
 </addon>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="repository.felmel" name="FEL/MEL Kodi Repository" version="1.0.1" provider-name="Xavier Reynolds">
+<addon id="repository.felmel" name="FEL/MEL Kodi Repository" version="1.1.0" provider-name="Xavier Reynolds">
     <requires>
         <import addon="xbmc.addon" version="12.0.0"/>
     </requires>
@@ -12,12 +12,12 @@
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">FEL Cinema, MEL Cinema, FEL/MEL TV &amp; SpeedTest Pro — by Xavier Reynolds</summary>
-        <description lang="en_GB">Official Kodi repository by Xavier Reynolds hosting FEL Cinema, MEL Cinema, FEL/MEL TV, and SpeedTest Pro.</description>
+        <summary lang="en_GB">FEL Cinema, MEL Cinema, FEL/MEL TV, Blu-ray Cinema, DVD Cinema &amp; SpeedTest Pro — by Xavier Reynolds</summary>
+        <description lang="en_GB">Official Kodi repository by Xavier Reynolds hosting FEL Cinema, MEL Cinema, FEL/MEL TV, Blu-ray Cinema, DVD Cinema, and SpeedTest Pro. Bring your own Debrid or AIOStreams account — zero credentials bundled.</description>
         <platform>all</platform>
     </extension>
 </addon>
-<addon id="plugin.video.felcinema" name="FEL Cinema" version="1.5.0" provider-name="Xavier Reynolds">
+<addon id="plugin.video.felcinema" name="FEL Cinema" version="2.0.0" provider-name="Xavier Reynolds">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="script.module.requests" version="2.25.0"/>
@@ -26,26 +26,8 @@
         <provides>video</provides>
     </extension>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">Dolby Vision Profile 7 FEL 4K UHD Cinema (1,280 Audited Titles)</summary>
-        <description lang="en_GB">Dedicated 4K Dolby Vision Profile 7 FEL movie player featuring 1,280 audited UHD Blu-ray FEL titles scraped from Appz4Fun, RESET_9999, Blu-ray.com, CoreELEC, and DigiRaw (through 2026), True Expanded-Brightness FEL &amp; Hidden FEL SteelBook Re-Issues, Boutique UK/EU Imports, madVR HDR brightness sorting, Live Cross-Catalog &amp; BDInfo/dovi_tool Auditor, plus AIOStreams &amp; Direct Debrid (RD/AD/TB/PM) support.</description>
-        <platform>all</platform>
-        <assets>
-            <icon>resources/icon.png</icon>
-            <fanart>resources/fanart.jpg</fanart>
-        </assets>
-    </extension>
-</addon>
-<addon id="plugin.video.felmeltv" name="FEL/MEL TV" version="1.4.0" provider-name="Xavier Reynolds">
-    <requires>
-        <import addon="xbmc.python" version="3.0.0"/>
-        <import addon="script.module.requests" version="2.25.0"/>
-    </requires>
-    <extension point="xbmc.python.pluginsource" library="default.py">
-        <provides>video</provides>
-    </extension>
-    <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">4K Dolby Vision FEL &amp; MEL TV Series (216 Shows • 41 UHD Discs)</summary>
-        <description lang="en_GB">Dedicated 4K Dolby Vision Profile 7 FEL &amp; MEL TV series player featuring 216 curated series (41 4K UHD Blu-ray Discs including 7 confirmed FEL, 158 4K Dolby Vision shows, and 33 B&amp;W/Hybrid series with Disney+ style Versions switcher), best-quality cached RD+ FEL/MEL sorting, live global TV search, plus AIOStreams &amp; Direct Debrid support.</description>
+        <summary lang="en_GB">Dolby Vision Profile 7 FEL 4K UHD Cinema (1,288 Audited Titles + Netflix UI)</summary>
+        <description lang="en_GB">Dedicated 4K Dolby Vision Profile 7 FEL movie player featuring 1,288 audited UHD Blu-ray FEL titles, Netflix-style Glass TV UI, Personalized Recommended For You engine, Bass Shaker &amp; Dolby Atmos Showcase, True Expanded-Brightness FEL &amp; Hidden FEL SteelBook Re-Issues, madVR HDR brightness sorting, Live BDInfo/dovi_tool Auditor, and SQLite stream caching. Bring your own Debrid (TorBox, Real-Debrid, AllDebrid, Premiumize, etc.) or AIOStreams account — no credentials bundled.</description>
         <platform>all</platform>
         <assets>
             <icon>resources/icon.png</icon>
@@ -53,7 +35,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="plugin.video.melcinema" name="MEL Cinema" version="1.3.0" provider-name="Xavier Reynolds">
+<addon id="plugin.video.melcinema" name="MEL Cinema" version="2.0.0" provider-name="Xavier Reynolds">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="script.module.requests" version="2.25.0"/>
@@ -62,8 +44,62 @@
         <provides>video</provides>
     </extension>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">Dolby Vision Profile 7 MEL, Bloated MEL &amp; Native 4K UHD Cinema (1,195 Titles)</summary>
-        <description lang="en_GB">Dedicated 4K Dolby Vision Profile 7 MEL movie player with 1,195 audited titles (through Nov 2026): Verified Bloated MEL (~1.6–2.7 Mb/s flat-stream) showcase, Sony SteelBook DV Re-Issues, Boutique UK/EU Imports, DigiRaw Real-or-Fake 4K data, RESET_9999 madVR HDR brightness sorting, Live Cross-Catalog &amp; BDInfo/dovi_tool Auditor, plus AIOStreams &amp; Direct Debrid support.</description>
+        <summary lang="en_GB">Dolby Vision Profile 7 MEL &amp; Native 4K UHD Cinema (1,564 Audited Titles + Netflix UI)</summary>
+        <description lang="en_GB">Dedicated 4K Dolby Vision Profile 7 MEL movie player with 1,564 audited titles, Netflix-style Glass TV UI, Personalized Recommended For You engine, Bass Shaker &amp; Dolby Atmos Showcase, Verified Bloated MEL showcase, Sony SteelBook DV Re-Issues, DigiRaw Real-or-Fake 4K data, madVR HDR brightness sorting, and SQLite caching. Bring your own Debrid (TorBox, Real-Debrid, AllDebrid, Premiumize, etc.) or AIOStreams account — no credentials bundled.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="plugin.video.felmeltv" name="FEL/MEL TV" version="2.0.0" provider-name="Xavier Reynolds">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" version="2.25.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">4K Dolby Vision FEL &amp; MEL TV Series (487 Curated Shows + Versions Switcher)</summary>
+        <description lang="en_GB">Dedicated 4K Dolby Vision Profile 7 FEL &amp; MEL TV series player featuring 487 curated 4K UHD Disc, Dolby Vision, and B&amp;W/Hybrid series with Disney+ style Colour vs. B&amp;W Versions switcher, best-quality cached FEL/MEL sorting, live global TV search, and smooth playback handoff. Bring your own Debrid (TorBox, Real-Debrid, AllDebrid, Premiumize, etc.) or AIOStreams account — no credentials bundled.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="plugin.video.bluraycinema" name="Blu-ray Cinema" version="2.0.0" provider-name="Xavier Reynolds">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" version="2.25.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">4K HDR10 &amp; 1080p Blu-ray Remux Cinema (12,617 Indexed Movies + Live IMDb Search)</summary>
+        <description lang="en_GB">Browse 12,617 verified 4K UHD &amp; 1080p Blu-ray movies plus live IMDb search for any film ever released, featuring Netflix-style Glass TV UI, Personalized Recommended For You engine, and fast SQLite cached-first playback. Bring your own Debrid (TorBox, Real-Debrid, AllDebrid, Premiumize, etc.) or AIOStreams account — no credentials bundled.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+<addon id="plugin.video.dvdcinema" name="DVD Cinema" version="2.0.0" provider-name="Xavier Reynolds">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" version="2.25.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Classic, Cult &amp; DVD-Era Cinema (11,387 Indexed Movies + Live IMDb Search)</summary>
+        <description lang="en_GB">Browse 11,387 classic, cult, and DVD-era movies plus live IMDb search for every movie in existence, featuring Netflix-style Glass TV UI and SD/DVD/Remux stream support ideal for 4K upscaling. Bring your own Debrid (TorBox, Real-Debrid, AllDebrid, Premiumize, etc.) or AIOStreams account — no credentials bundled.</description>
         <platform>all</platform>
         <assets>
             <icon>resources/icon.png</icon>

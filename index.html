@@ -13,6 +13,7 @@
       --muted: #9aa7bc;
       --accent: #4da6ff;
       --accent2: #7ee787;
+      --warn: #ffb84d;
       --badge: #1a253a;
     }
     * { box-sizing: border-box; }
@@ -24,7 +25,7 @@
       line-height: 1.6;
     }
     .wrap {
-      max-width: 980px;
+      max-width: 1020px;
       margin: 0 auto;
       padding: 44px 20px 72px;
     }
@@ -43,100 +44,103 @@
     }
     h1 {
       margin: 0 0 10px;
-      font-size: 2.3rem;
+      font-size: 2.35rem;
       line-height: 1.15;
     }
     .subtitle {
       color: var(--muted);
       margin: 0 0 26px;
-      font-size: 1.08rem;
-      max-width: 780px;
+      font-size: 1.06rem;
+      max-width: 820px;
     }
     .stats {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
       gap: 12px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
     .stat {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 14px 16px;
+      text-align: center;
     }
     .stat strong {
       display: block;
-      font-size: 1.35rem;
+      font-size: 1.4rem;
       color: var(--accent2);
+      line-height: 1.2;
     }
     .stat span {
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       color: var(--muted);
     }
+    .security-banner {
+      background: linear-gradient(135deg, rgba(22, 42, 32, 0.9), rgba(17, 22, 34, 0.95));
+      border: 1px solid #2b5a42;
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      color: #d7f5e1;
+      font-size: 0.94rem;
+    }
+    .security-banner strong { color: var(--accent2); }
     .box {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 20px 22px;
-      margin-bottom: 28px;
+      margin-bottom: 24px;
     }
     .url-box {
       display: block;
+      margin: 10px 0 14px;
+      padding: 12px 14px;
       background: #080b11;
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 12px 14px;
-      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-      font-size: 1rem;
+      border-radius: 10px;
+      font-size: 0.98rem;
       color: var(--accent2);
-      margin: 10px 0 14px;
       word-break: break-all;
-    }
-    .zip-wrap {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 8px;
     }
     .zip-wrap a {
       display: inline-block;
       background: var(--accent);
-      color: #06101e;
+      color: #06101d;
       font-weight: 700;
       text-decoration: none;
       padding: 10px 18px;
-      border-radius: 8px;
-      font-size: 0.94rem;
-    }
-    .zip-wrap a:hover { opacity: 0.9; }
-    .direct-zips {
-      margin-top: 14px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border);
-    }
-    .direct-zips small {
-      display: block;
-      color: var(--muted);
+      border-radius: 10px;
+      margin-right: 10px;
       margin-bottom: 8px;
     }
+    .direct-zips {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+      align-items: center;
+    }
+    .direct-zips small {
+      width: 100%;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
     .direct-zips a {
-      display: inline-block;
-      background: var(--badge);
       color: var(--accent);
-      border: 1px solid var(--border);
-      font-weight: 600;
       text-decoration: none;
-      padding: 6px 12px;
+      font-size: 0.88rem;
+      background: #0b101b;
+      border: 1px solid var(--border);
+      padding: 5px 10px;
       border-radius: 8px;
-      font-size: 0.86rem;
-      margin: 0 8px 8px 0;
     }
     .direct-zips a:hover { border-color: var(--accent); }
     .pillars {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 14px;
-      margin-bottom: 10px;
     }
     .pillar {
       background: var(--card);
@@ -147,6 +151,7 @@
     .pillar strong { display: block; margin-bottom: 6px; font-size: 0.98rem; }
     .pillar p { margin: 0; color: var(--muted); font-size: 0.88rem; }
     h2 { margin: 36px 0 16px; font-size: 1.45rem; }
+    h3 { margin: 18px 0 8px; font-size: 1.08rem; color: var(--accent); }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -199,60 +204,83 @@
       margin-top: 2px;
     }
     .card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
-    ol { padding-left: 20px; color: var(--muted); }
-    ol li { margin-bottom: 6px; }
-    ol strong { color: var(--text); }
+    ol, ul { padding-left: 20px; color: var(--muted); }
+    ol li, ul li { margin-bottom: 7px; }
+    ol strong, ul strong { color: var(--text); }
     code {
       background: #080b11;
       padding: 2px 6px;
       border-radius: 4px;
       color: #eef3f9;
     }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 9px 12px;
+      text-align: left;
+    }
+    th { background: #0d1320; color: var(--text); }
+    td { color: var(--muted); }
+    td strong { color: var(--text); }
+    a { color: var(--accent); }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <span class="eyebrow">Engineered by Xavier Reynolds &bull; Zero-Bloat 4K UHD Performance</span>
+    <span class="eyebrow">Engineered by Xavier Reynolds &bull; v2.0.0 Suite &bull; Zero-Bloat 4K UHD Performance</span>
     <h1>FEL/MEL Kodi Repository</h1>
-    <p class="subtitle">Built from the ground up for speed, precision, and reference-grade 4K UHD Dolby Vision (Profile 7 FEL &amp; MEL) playback — packing audited catalogs, SQLite stream caching, madVR HDR sorting, live BDInfo/dovi_tool auditing, and multi-scraper streaming that no generic Kodi add-on comes close to.</p>
+    <p class="subtitle">Built from the ground up for speed, precision, and reference-grade playback across 4K UHD Dolby Vision (Profile 7 FEL &amp; MEL), Blu-ray Remuxes, Classic DVD Cinema, and 4K DV TV Series — featuring a 1:1 Netflix-style Glass TV UI, Personalized Recommendations, Bass Shaker &amp; Dolby Atmos Showcase, and local SQLite caching.</p>
 
     <div class="stats">
-      <div class="stat"><strong>1,280</strong><span>Audited 4K DV FEL Movies</span></div>
-      <div class="stat"><strong>1,195</strong><span>Audited 4K DV MEL Movies</span></div>
-      <div class="stat"><strong>216</strong><span>Curated 4K DV &amp; B&amp;W TV Shows</span></div>
-      <div class="stat"><strong>Zero Bloat</strong><span>SQLite Cache &amp; 9 Debrids</span></div>
+      <div class="stat"><strong>1,288</strong><span>4K DV FEL Movies</span></div>
+      <div class="stat"><strong>1,564</strong><span>4K DV MEL Movies</span></div>
+      <div class="stat"><strong>487</strong><span>4K DV &amp; B&amp;W TV Shows</span></div>
+      <div class="stat"><strong>12,617</strong><span>Indexed Blu-ray Movies</span></div>
+      <div class="stat"><strong>11,387</strong><span>Classic &amp; DVD Movies</span></div>
+    </div>
+
+    <div class="security-banner">
+      <strong>&#x1F512; Bring Your Own Debrid (BYOD) Security Guarantee:</strong>
+      Zero API keys, tokens, or personal Debrid/AIOStreams credentials are included in any zip. Streaming is strictly locked until you link <strong>your own</strong> Debrid or AIOStreams account. Credentials stay strictly local in your Kodi profile, and P2P/torrenting is disabled by default.
     </div>
 
     <div class="box">
       <strong>Kodi File Manager Source URL:</strong>
       <code class="url-box">https://xavierreyn97.github.io/xavierreyn/</code>
-      <div class="zip-wrap"><a href="repository.felmel-1.0.1.zip">repository.felmel-1.0.1.zip</a></div>
+      <div class="zip-wrap"><a href="repository.felmel-1.1.0.zip">repository.felmel-1.1.0.zip</a></div>
       <div class="direct-zips">
         <small>Or install individual add-on zips directly:</small>
-        <a href="plugin.video.felcinema-1.5.0.zip">plugin.video.felcinema-1.5.0.zip</a>
-        <a href="plugin.video.melcinema-1.3.0.zip">plugin.video.melcinema-1.3.0.zip</a>
-        <a href="plugin.video.felmeltv-1.4.0.zip">plugin.video.felmeltv-1.4.0.zip</a>
+        <a href="plugin.video.felcinema-2.0.0.zip">plugin.video.felcinema-2.0.0.zip</a>
+        <a href="plugin.video.melcinema-2.0.0.zip">plugin.video.melcinema-2.0.0.zip</a>
+        <a href="plugin.video.felmeltv-2.0.0.zip">plugin.video.felmeltv-2.0.0.zip</a>
+        <a href="plugin.video.bluraycinema-2.0.0.zip">plugin.video.bluraycinema-2.0.0.zip</a>
+        <a href="plugin.video.dvdcinema-2.0.0.zip">plugin.video.dvdcinema-2.0.0.zip</a>
         <a href="script.speedtest.pro-1.0.0.zip">script.speedtest.pro-1.0.0.zip</a>
       </div>
     </div>
 
-    <h2>Why Nothing Else Comes Close</h2>
+    <h2>What&rsquo;s New in v2.0.0</h2>
     <div class="pillars">
       <div class="pillar">
-        <strong>Blazing Speed &amp; SQLite Cache</strong>
-        <p>Lightweight architecture with instant menus, local SQLite stream caching, and cached-first 4K Remux sorting across 9 Debrid providers + Comet, MediaFusion, Jackettio, StremThru &amp; AIOStreams.</p>
+        <strong>1:1 Netflix-Style Glass TV UI</strong>
+        <p>Fullscreen Netflix-inspired browsing in FEL Cinema, MEL Cinema, Blu-ray Cinema, and DVD Cinema with instant hero artwork, row navigation, detail popups, and a live Debrid status indicator.</p>
       </div>
       <div class="pillar">
-        <strong>Reference-Grade Auditing</strong>
-        <p>Live Cross-Catalog &amp; BDInfo/dovi_tool Auditor, RESET_9999 madVR HDR peak-brightness sorting, DigiRaw Real-or-Fake 4K data, plus Real-Debrid Cloud Library scraping.</p>
+        <strong>Personalized Recommendations</strong>
+        <p>Smart &ldquo;Recommended For You&rdquo; engine built automatically from your own Kodi watch history and your linked Debrid history across all add-ons.</p>
       </div>
       <div class="pillar">
-        <strong>Exclusive Playback &amp; Privacy</strong>
-        <p>Disney+ style Colour vs. Black &amp; White Versions switcher in FEL/MEL TV, Expanded-Brightness &amp; Hidden FEL SteelBooks, Adult Content Filter, HTTP/SOCKS Proxy, and optional Direct P2P toggle.</p>
+        <strong>Bass Shaker &amp; Atmos Showcase</strong>
+        <p>Dedicated curated section highlighting forum-rated (AVSForum, r/hometheater, Blu-ray.com) body-shaking LFE and Dolby Atmos 4K UHD titles.</p>
       </div>
       <div class="pillar">
-        <strong>4K Remux Speed Diagnostics</strong>
-        <p>Built-in SpeedTest Pro tests single-stream, 4&times; multi-stream, and Real-Debrid CDN throughput with a 4K UHD Remux readiness verdict.</p>
+        <strong>Strict Bring-Your-Own-Debrid</strong>
+        <p>No bundled keys. Supports 9 Debrid services (TorBox, Real-Debrid, AllDebrid, Premiumize, etc.) plus your own AIOStreams / Comet / StremThru manifests with SQLite caching.</p>
       </div>
     </div>
 
@@ -265,10 +293,10 @@
             <img src="zips/plugin.video.felcinema/resources/icon.png" alt="FEL Cinema Icon">
             <div>
               <div class="card-title">FEL Cinema</div>
-              <span class="badge">v1.5.0 &bull; 4K DV FEL Movies &bull; By Xavier Reynolds</span>
+              <span class="badge">v2.0.0 &bull; 1,288 4K DV FEL Movies</span>
             </div>
           </div>
-          <p>The ultimate 4K Dolby Vision Profile 7 FEL movie player: 1,280 audited UHD Blu-ray FEL titles, True Expanded-Brightness &amp; Hidden FEL SteelBooks, madVR HDR brightness sorting, live BDInfo/dovi_tool auditor, SQLite cache, and blazing-fast Comet / AIOStreams / Debrid playback.</p>
+          <p>The definitive 4K Dolby Vision Profile 7 FEL movie player: 1,288 audited UHD Blu-ray FEL titles, Netflix-style Glass UI, Recommended For You, Bass Shaker &amp; Dolby Atmos Showcase, madVR HDR brightness sorting, and live BDInfo/dovi_tool auditor.</p>
         </div>
       </div>
 
@@ -279,10 +307,10 @@
             <img src="zips/plugin.video.melcinema/resources/icon.png" alt="MEL Cinema Icon">
             <div>
               <div class="card-title">MEL Cinema</div>
-              <span class="badge">v1.3.0 &bull; 4K DV MEL Movies &bull; By Xavier Reynolds</span>
+              <span class="badge">v2.0.0 &bull; 1,564 4K DV MEL Movies</span>
             </div>
           </div>
-          <p>Dedicated 4K Dolby Vision Profile 7 MEL &amp; Native 4K UHD movie player with 1,195 audited titles, Verified Bloated MEL showcase, Sony SteelBook DV re-issues, DigiRaw Real-or-Fake 4K data, madVR HDR sorting, SQLite cache, and instant Comet / AIOStreams / Debrid support.</p>
+          <p>Dedicated 4K Dolby Vision Profile 7 MEL &amp; Native 4K UHD movie player with 1,564 audited titles, Netflix-style Glass UI, Recommended For You, Bass Shaker &amp; Atmos Showcase, Verified Bloated MEL showcase, and DigiRaw Real-or-Fake 4K data.</p>
         </div>
       </div>
 
@@ -293,10 +321,38 @@
             <img src="zips/plugin.video.felmeltv/resources/icon.png" alt="FEL/MEL TV Icon">
             <div>
               <div class="card-title">FEL/MEL TV</div>
-              <span class="badge">v1.4.0 &bull; 4K DV TV Series &bull; By Xavier Reynolds</span>
+              <span class="badge">v2.0.0 &bull; 487 Curated 4K DV TV Shows</span>
             </div>
           </div>
-          <p>4K Dolby Vision FEL &amp; MEL TV series player featuring 216 curated shows (41 4K UHD Discs, 158 4K DV series, and 33 B&amp;W/Hybrid series with a Disney+ style Colour vs. B&amp;W Versions switcher), SQLite cache, cached-first FEL/MEL sorting, and global TV search.</p>
+          <p>4K Dolby Vision FEL &amp; MEL TV series player featuring 487 curated UHD Disc, 4K Dolby Vision, and B&amp;W/Hybrid shows with a Disney+ style Colour vs. B&amp;W Versions switcher, smooth playback handoff, and global TV search.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="cover" src="zips/plugin.video.bluraycinema/resources/fanart.jpg" alt="Blu-ray Cinema Cover Art">
+        <div class="card-body">
+          <div class="card-head">
+            <img src="zips/plugin.video.bluraycinema/resources/icon.png" alt="Blu-ray Cinema Icon">
+            <div>
+              <div class="card-title">Blu-ray Cinema</div>
+              <span class="badge">v2.0.0 &bull; 12,617 Blu-ray Movies + Live Search</span>
+            </div>
+          </div>
+          <p>Complete 4K HDR10 &amp; 1080p Blu-ray Remux library with 12,617 indexed movies plus Live IMDb Search for any film ever made, Netflix-style Glass UI, Personalized Recommendations, and cached-first Debrid streaming.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="cover" src="zips/plugin.video.dvdcinema/resources/fanart.jpg" alt="DVD Cinema Cover Art">
+        <div class="card-body">
+          <div class="card-head">
+            <img src="zips/plugin.video.dvdcinema/resources/icon.png" alt="DVD Cinema Icon">
+            <div>
+              <div class="card-title">DVD Cinema</div>
+              <span class="badge">v2.0.0 &bull; 11,387 Classic &amp; DVD Movies</span>
+            </div>
+          </div>
+          <p>Browse 11,387 classic, cult, and DVD-era movies plus Live IMDb Search for every film in existence, featuring Netflix-style Glass UI and SD/DVD/Remux stream support ideal for 4K upscaling.</p>
         </div>
       </div>
 
@@ -307,7 +363,7 @@
             <img src="zips/script.speedtest.pro/resources/icon.png" alt="SpeedTest Pro Icon">
             <div>
               <div class="card-title">SpeedTest Pro</div>
-              <span class="badge">v1.0.0 &bull; 4K Remux Utility &bull; By Xavier Reynolds</span>
+              <span class="badge">v1.0.0 &bull; 4K Remux Speed Utility</span>
             </div>
           </div>
           <p>Precision in-Kodi internet &amp; Real-Debrid CDN speed test measuring Ping, Single-Stream Download (matching Kodi playback), 4&times; Multi-Stream Peak, and Upload with a 4K UHD FEL/MEL Remux readiness verdict.</p>
@@ -315,15 +371,67 @@
       </div>
     </div>
 
-    <h2>How to Install in Kodi</h2>
+    <h2>Step 1: How to Install in Kodi</h2>
     <div class="box">
       <ol>
-        <li>Open <strong>Kodi</strong> &rarr; <strong>Settings</strong> &rarr; <strong>System</strong> &rarr; <strong>Add-ons</strong> &rarr; enable <strong>Unknown sources</strong>.</li>
+        <li>Open <strong>Kodi</strong> &rarr; <strong>Settings</strong> (gear icon) &rarr; <strong>System</strong> &rarr; <strong>Add-ons</strong> &rarr; enable <strong>Unknown sources</strong>.</li>
         <li>Go to <strong>Settings</strong> &rarr; <strong>File Manager</strong> &rarr; <strong>Add source</strong>.</li>
-        <li>Enter <code>https://xavierreyn97.github.io/xavierreyn/</code> and name it <strong>FEL-MEL</strong>.</li>
-        <li>Go to <strong>Add-ons</strong> &rarr; <strong>Install from zip file</strong> &rarr; <strong>FEL-MEL</strong> &rarr; select <code>repository.felmel-1.0.1.zip</code> (or any individual zip directly).</li>
-        <li>Go to <strong>Install from repository</strong> &rarr; <strong>FEL/MEL Kodi Repository</strong> to install or auto-update all add-ons.</li>
+        <li>Click <code>&lt;None&gt;</code> and enter: <code>https://xavierreyn97.github.io/xavierreyn/</code></li>
+        <li>Name the source <strong>FEL-MEL</strong> and click <strong>OK</strong>.</li>
+        <li>Go to <strong>Add-ons</strong> &rarr; <strong>Install from zip file</strong> &rarr; <strong>FEL-MEL</strong> &rarr; select <code>repository.felmel-1.1.0.zip</code> (recommended for automatic updates), or install any add-on zip directly.</li>
+        <li>Go to <strong>Install from repository</strong> &rarr; <strong>FEL/MEL Kodi Repository</strong> &rarr; <strong>Video add-ons</strong> to install <strong>FEL Cinema</strong>, <strong>MEL Cinema</strong>, <strong>FEL/MEL TV</strong>, <strong>Blu-ray Cinema</strong>, and <strong>DVD Cinema</strong>.</li>
       </ol>
+    </div>
+
+    <h2>Step 2: Link Your Own Debrid Account (Required to Stream)</h2>
+    <div class="box">
+      <p style="margin-top:0;color:var(--muted);">No personal keys or accounts are included. To stream any movie or TV episode, authorize <strong>your own</strong> Debrid or AIOStreams account inside the add-on:</p>
+
+      <h3>Option A &mdash; Direct Debrid Login (Fastest &amp; Recommended)</h3>
+      <p style="color:var(--muted);">Click any title (or open <strong>Debrid Accounts &amp; Login</strong> / <strong>Add-on Settings</strong>) to link your account on screen:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Debrid Provider</th>
+            <th>Setup Steps</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>TorBox</strong></td>
+            <td>Copy your API Key from <code>torbox.app/settings</code> &rarr; click <strong>Login to TorBox</strong> and paste it.</td>
+          </tr>
+          <tr>
+            <td><strong>Real-Debrid</strong></td>
+            <td>Click <strong>Login to Real-Debrid</strong> &rarr; authorize on screen via <code>real-debrid.com/device</code> (Device Code) or paste your API key from <code>real-debrid.com/apitoken</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>AllDebrid</strong></td>
+            <td>Click <strong>Login to AllDebrid</strong> &rarr; authorize via <code>alldebrid.com/pin</code> (PIN Code) or paste your API key.</td>
+          </tr>
+          <tr>
+            <td><strong>Premiumize</strong></td>
+            <td>Copy your API Key from <code>premiumize.me/account</code> &rarr; click <strong>Login to Premiumize</strong> and paste it.</td>
+          </tr>
+          <tr>
+            <td><strong>5 More Debrids</strong></td>
+            <td>Open <strong>Add-on Settings &rarr; More Debrids</strong> to enter keys for <strong>Debrid-Link</strong>, <strong>EasyDebrid</strong>, <strong>OffCloud</strong>, <strong>PikPak</strong>, or <strong>Debrider</strong>.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Option B &mdash; Your Own AIOStreams / Comet / Stremio Manifest (Optional)</h3>
+      <ol>
+        <li>Open <strong>Add-on Settings &rarr; AIOStreams</strong>, enable <strong>Use AIOStreams</strong>, and enter your own <strong>Instance URL</strong>, <strong>UUID</strong>, and <strong>Password</strong>.</li>
+        <li>Optionally open <strong>Pro Scrapers &amp; Cache</strong> to paste your own Comet, MediaFusion, Jackettio, or StremThru manifest URLs.</li>
+      </ol>
+
+      <h3>Security &amp; Privacy</h3>
+      <ul>
+        <li><strong>Local Only:</strong> Credentials are stored exclusively on your own Kodi device in <code>userdata/addon_data/&lt;addon_id&gt;/settings.xml</code>.</li>
+        <li><strong>Debrid-Only Default:</strong> Direct P2P torrenting is disabled by default.</li>
+        <li><strong>One-Click Logout:</strong> Clear saved credentials anytime from <strong>Debrid Accounts &amp; Login &rarr; Logout</strong>.</li>
+      </ul>
     </div>
   </div>
 </body>
