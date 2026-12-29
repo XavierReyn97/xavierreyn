@@ -1,4 +1,4 @@
-# ⚡ FEL/MEL Kodi Repository — Built by Xavier Reynolds
+# ⚡ FEL/MEL Kodi Repository — Built by Xavier R
 
 > **Purpose-built for 4K UHD Dolby Vision, Blu-ray & Classic Cinema purists. Zero bloat. Instant Netflix-style Glass TV UI. 27,300+ indexed titles.**
 
@@ -32,7 +32,7 @@ https://xavierreyn97.github.io/xavierreyn/
 
 ## 📦 Included Add-ons
 
-### <img src="zips/plugin.video.felcinema/resources/icon.png" width="32" align="absmiddle" alt="FEL Cinema"> FEL Cinema (`v2.0.0`) — *by Xavier Reynolds*
+### <img src="zips/plugin.video.felcinema/resources/icon.png" width="32" align="absmiddle" alt="FEL Cinema"> FEL Cinema (`v2.0.0`) — *by Xavier R*
 <p>
   <img src="zips/plugin.video.felcinema/resources/fanart.jpg" width="640" alt="FEL Cinema Cover Art">
 </p>
@@ -41,7 +41,7 @@ The definitive **4K Dolby Vision Profile 7 FEL** movie experience: **1,288 audit
 
 ---
 
-### <img src="zips/plugin.video.melcinema/resources/icon.png" width="32" align="absmiddle" alt="MEL Cinema"> MEL Cinema (`v2.0.0`) — *by Xavier Reynolds*
+### <img src="zips/plugin.video.melcinema/resources/icon.png" width="32" align="absmiddle" alt="MEL Cinema"> MEL Cinema (`v2.0.0`) — *by Xavier R*
 <p>
   <img src="zips/plugin.video.melcinema/resources/fanart.jpg" width="640" alt="MEL Cinema Cover Art">
 </p>
@@ -50,7 +50,7 @@ Dedicated **4K Dolby Vision Profile 7 MEL & Native 4K UHD** movie player featuri
 
 ---
 
-### <img src="zips/plugin.video.felmeltv/resources/icon.png" width="32" align="absmiddle" alt="FEL/MEL TV"> FEL/MEL TV (`v2.0.0`) — *by Xavier Reynolds*
+### <img src="zips/plugin.video.felmeltv/resources/icon.png" width="32" align="absmiddle" alt="FEL/MEL TV"> FEL/MEL TV (`v2.0.0`) — *by Xavier R*
 <p>
   <img src="zips/plugin.video.felmeltv/resources/fanart.jpg" width="640" alt="FEL/MEL TV Cover Art">
 </p>
@@ -59,7 +59,7 @@ Dedicated **4K Dolby Vision FEL & MEL TV Series** player with **487 curated show
 
 ---
 
-### <img src="zips/plugin.video.bluraycinema/resources/icon.png" width="32" align="absmiddle" alt="Blu-ray Cinema"> Blu-ray Cinema (`v2.0.0`) — *by Xavier Reynolds*
+### <img src="zips/plugin.video.bluraycinema/resources/icon.png" width="32" align="absmiddle" alt="Blu-ray Cinema"> Blu-ray Cinema (`v2.0.0`) — *by Xavier R*
 <p>
   <img src="zips/plugin.video.bluraycinema/resources/fanart.jpg" width="640" alt="Blu-ray Cinema Cover Art">
 </p>
@@ -68,7 +68,7 @@ Complete **4K HDR10 & 1080p Blu-ray Remux** movie library featuring **12,617 ind
 
 ---
 
-### <img src="zips/plugin.video.dvdcinema/resources/icon.png" width="32" align="absmiddle" alt="DVD Cinema"> DVD Cinema (`v2.0.0`) — *by Xavier Reynolds*
+### <img src="zips/plugin.video.dvdcinema/resources/icon.png" width="32" align="absmiddle" alt="DVD Cinema"> DVD Cinema (`v2.0.0`) — *by Xavier R*
 <p>
   <img src="zips/plugin.video.dvdcinema/resources/fanart.jpg" width="640" alt="DVD Cinema Cover Art">
 </p>
@@ -77,7 +77,7 @@ Dedicated **Classic, Cult & DVD-Era Cinema** player featuring **11,387 indexed m
 
 ---
 
-### <img src="zips/script.speedtest.pro/resources/icon.png" width="32" align="absmiddle" alt="SpeedTest Pro"> SpeedTest Pro (`v1.0.0`) — *by Xavier Reynolds*
+### <img src="zips/script.speedtest.pro/resources/icon.png" width="32" align="absmiddle" alt="SpeedTest Pro"> SpeedTest Pro (`v1.0.0`) — *by Xavier R*
 <p>
   <img src="zips/script.speedtest.pro/resources/fanart.jpg" width="640" alt="SpeedTest Pro Cover Art">
 </p>

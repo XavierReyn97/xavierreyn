@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="repository.felmel" name="FEL/MEL Kodi Repository" version="1.1.0" provider-name="Xavier Reynolds">
+<addon id="repository.felmel" name="FEL/MEL Kodi Repository" version="1.1.0" provider-name="Xavier R">
     <requires>
         <import addon="xbmc.addon" version="12.0.0"/>
     </requires>
@@ -12,12 +12,12 @@
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">FEL Cinema, MEL Cinema, FEL/MEL TV, Blu-ray Cinema, DVD Cinema &amp; SpeedTest Pro — by Xavier Reynolds</summary>
-        <description lang="en_GB">Official Kodi repository by Xavier Reynolds hosting FEL Cinema, MEL Cinema, FEL/MEL TV, Blu-ray Cinema, DVD Cinema, and SpeedTest Pro. Bring your own Debrid or AIOStreams account — zero credentials bundled.</description>
+        <summary lang="en_GB">FEL Cinema, MEL Cinema, FEL/MEL TV, Blu-ray Cinema, DVD Cinema &amp; SpeedTest Pro — by Xavier R</summary>
+        <description lang="en_GB">Official Kodi repository by Xavier R hosting FEL Cinema, MEL Cinema, FEL/MEL TV, Blu-ray Cinema, DVD Cinema, and SpeedTest Pro. Bring your own Debrid or AIOStreams account — zero credentials bundled.</description>
         <platform>all</platform>
     </extension>
 </addon>
-<addon id="plugin.video.felcinema" name="FEL Cinema" version="2.0.0" provider-name="Xavier Reynolds">
+<addon id="plugin.video.felcinema" name="FEL Cinema" version="2.0.0" provider-name="Xavier R">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="script.module.requests" version="2.25.0"/>
@@ -35,7 +35,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="plugin.video.melcinema" name="MEL Cinema" version="2.0.0" provider-name="Xavier Reynolds">
+<addon id="plugin.video.melcinema" name="MEL Cinema" version="2.0.0" provider-name="Xavier R">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="script.module.requests" version="2.25.0"/>
@@ -53,7 +53,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="plugin.video.felmeltv" name="FEL/MEL TV" version="2.0.0" provider-name="Xavier Reynolds">
+<addon id="plugin.video.felmeltv" name="FEL/MEL TV" version="2.0.0" provider-name="Xavier R">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="script.module.requests" version="2.25.0"/>
@@ -71,7 +71,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="plugin.video.bluraycinema" name="Blu-ray Cinema" version="2.0.0" provider-name="Xavier Reynolds">
+<addon id="plugin.video.bluraycinema" name="Blu-ray Cinema" version="2.0.0" provider-name="Xavier R">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="script.module.requests" version="2.25.0"/>
@@ -89,7 +89,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="plugin.video.dvdcinema" name="DVD Cinema" version="2.0.0" provider-name="Xavier Reynolds">
+<addon id="plugin.video.dvdcinema" name="DVD Cinema" version="2.0.0" provider-name="Xavier R">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="script.module.requests" version="2.25.0"/>
@@ -107,7 +107,7 @@
         </assets>
     </extension>
 </addon>
-<addon id="script.speedtest.pro" name="SpeedTest Pro" version="1.0.0" provider-name="Xavier Reynolds">
+<addon id="script.speedtest.pro" name="SpeedTest Pro" version="1.0.0" provider-name="Xavier R">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="script.module.requests" version="2.25.0"/>
